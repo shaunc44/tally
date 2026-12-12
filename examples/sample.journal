@@ -1,0 +1,35 @@
+; A sample journal. Every transaction must sum to zero.
+; Leave one amount blank and tally works it out for you.
+
+2026-01-01 Opening balance
+    Assets:Checking          4,200.00
+    Equity:Opening          -4,200.00
+
+2026-01-03 Paycheck
+    Assets:Checking          3,150.00
+    Income:Salary
+
+2026-01-04 Rent
+    Expenses:Housing         1,850.00
+    Assets:Checking
+
+2026-01-06 Groceries
+    Expenses:Food              142.37
+    Assets:Checking
+
+2026-01-09 Electric bill
+    Expenses:Utilities          96.10
+    Assets:Checking
+
+2026-01-12 Dinner out         ; split across two categories
+    Expenses:Food               61.50
+    Expenses:Fun                18.00
+    Liabilities:CreditCard
+
+2026-01-15 Gas
+    Expenses:Transport          48.75
+    Liabilities:CreditCard
+
+2026-01-20 Pay off card
+    Liabilities:CreditCard     128.25
+    Assets:Checking

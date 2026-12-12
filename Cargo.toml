@@ -1,0 +1,9 @@
+[package]
+name = "tally"
+version = "0.1.0"
+edition = "2021"
+description = "A tiny plain-text double-entry ledger for the terminal"
+readme = "README.md"
+
+[dependencies]
+# None on purpose: everything is built on the standard library.
